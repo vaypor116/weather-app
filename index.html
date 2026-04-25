@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="app">
+
+      <div class="header">
+        <h1>Weather</h1>
+        <p>Search any city in the world</p>
+      </div>
+
+      <div class="search-row">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="e.g. Lagos, London, New York..."
+          maxlength="100"
+        />
+        <button class="btn-search" id="search-btn">Search</button>
+      </div>
+
+      <!-- Loading state -->
+      <div class="loading" id="loading">
+        <div class="spinner"></div>
+        <p>Fetching weather data...</p>
+      </div>
+
+      <!-- Error state -->
+      <div class="error-card" id="error-msg"></div>
+
+      <!-- Weather result -->
+      <div id="weather-card" style="display:none;">
+        <div class="weather-card">
+
+          <div class="city-row">
+            <div>
+              <div class="city-name" id="city-name">—</div>
+              <div class="country" id="country">—</div>
+            </div>
+            <div class="date-time" id="date-time">—</div>
+          </div>
+
+          <div class="main-temp">
+            <div class="temp-big" id="temp">—</div>
+            <div class="weather-icon" id="w-icon"></div>
+          </div>
+
+          <div class="condition" id="condition">—</div>
+          <div class="feels-like" id="feels-like">—</div>
+
+          <div class="divider"></div>
+
+          <div class="details-grid">
+            <div class="detail-item">
+              <div class="detail-label">Humidity</div>
+              <div class="detail-val" id="humidity">—</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-label">Wind speed</div>
+              <div class="detail-val" id="wind">—</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-label">Visibility</div>
+              <div class="detail-val" id="visibility">—</div>
+            </div>
+            <div class="detail-item">
+              <div class="detail-label">Pressure</div>
+              <div class="detail-val" id="pressure">—</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

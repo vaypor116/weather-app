@@ -1,0 +1,291 @@
+/* =====================
+   Google Font Import
+   ===================== */
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700&family=DM+Sans:wght@400;500&display=swap');
+
+/* =====================
+   Reset & Base
+   ===================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: #f5f5f3;
+  color: #1a1a1a;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+/* =====================
+   App Container
+   ===================== */
+.app {
+  width: 100%;
+  max-width: 480px;
+}
+
+/* =====================
+   Header
+   ===================== */
+.header {
+  margin-bottom: 2rem;
+}
+
+.header h1 {
+  font-family: 'Syne', sans-serif;
+  font-size: 30px;
+  font-weight: 700;
+  color: #1a1a1a;
+  letter-spacing: -0.5px;
+}
+
+.header p {
+  font-size: 14px;
+  color: #999;
+  margin-top: 4px;
+}
+
+/* =====================
+   Search Row
+   ===================== */
+.search-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 1.5rem;
+}
+
+.search-row input {
+  flex: 1;
+  padding: 11px 16px;
+  border-radius: 12px;
+  border: 1px solid #e0e0e0;
+  background: #fff;
+  color: #1a1a1a;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.search-row input:focus {
+  border-color: #aaa;
+}
+
+.search-row input::placeholder {
+  color: #bbb;
+}
+
+.btn-search {
+  padding: 11px 20px;
+  border-radius: 12px;
+  border: none;
+  background: #1a1a1a;
+  color: #fff;
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: opacity 0.15s;
+  white-space: nowrap;
+}
+
+.btn-search:hover {
+  opacity: 0.75;
+}
+
+.btn-search:active {
+  opacity: 0.55;
+}
+
+/* =====================
+   Loading State
+   ===================== */
+.loading {
+  display: none;
+  text-align: center;
+  padding: 2.5rem 0;
+  color: #aaa;
+  font-size: 14px;
+}
+
+.spinner {
+  width: 28px;
+  height: 28px;
+  border: 2.5px solid #eee;
+  border-top-color: #1a1a1a;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  margin: 0 auto 0.75rem;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* =====================
+   Error Card
+   ===================== */
+.error-card {
+  display: none;
+  background: #fff5f5;
+  border: 1px solid #fecaca;
+  border-radius: 12px;
+  padding: 1rem 1.25rem;
+  color: #991b1b;
+  font-size: 14px;
+  margin-bottom: 1rem;
+}
+
+/* =====================
+   Weather Card
+   ===================== */
+.weather-card {
+  background: #fff;
+  border: 1px solid #e8e8e8;
+  border-radius: 20px;
+  padding: 2rem;
+  animation: fadeIn 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* =====================
+   City Row
+   ===================== */
+.city-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1.75rem;
+}
+
+.city-name {
+  font-family: 'Syne', sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  color: #1a1a1a;
+}
+
+.country {
+  font-size: 13px;
+  color: #999;
+  margin-top: 3px;
+}
+
+.date-time {
+  font-size: 13px;
+  color: #bbb;
+  text-align: right;
+  margin-top: 4px;
+}
+
+/* =====================
+   Temperature
+   ===================== */
+.main-temp {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 0.75rem;
+}
+
+.temp-big {
+  font-family: 'Syne', sans-serif;
+  font-size: 72px;
+  font-weight: 700;
+  color: #1a1a1a;
+  line-height: 1;
+}
+
+.temp-unit {
+  font-size: 32px;
+  color: #bbb;
+  font-weight: 400;
+}
+
+.weather-icon {
+  font-size: 56px;
+  line-height: 1;
+}
+
+.condition {
+  font-size: 16px;
+  color: #555;
+  text-transform: capitalize;
+  margin-bottom: 4px;
+}
+
+.feels-like {
+  font-size: 13px;
+  color: #aaa;
+}
+
+/* =====================
+   Divider
+   ===================== */
+.divider {
+  height: 1px;
+  background: #f0f0ee;
+  margin: 1.5rem 0;
+}
+
+/* =====================
+   Details Grid
+   ===================== */
+.details-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.25rem;
+}
+
+.detail-label {
+  font-size: 11px;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 5px;
+}
+
+.detail-val {
+  font-family: 'Syne', sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.detail-unit {
+  font-size: 13px;
+  color: #aaa;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 400;
+}
+
+/* =====================
+   Responsive
+   ===================== */
+@media (max-width: 480px) {
+  body {
+    padding: 1.5rem 1rem;
+  }
+
+  .temp-big {
+    font-size: 58px;
+  }
+
+  .weather-icon {
+    font-size: 44px;
+  }
+
+  .weather-card {
+    padding: 1.5rem;
+  }
+}
